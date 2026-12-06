@@ -10,7 +10,7 @@ pot $2 (1st $0.73 / 2nd $0.50 / 3rd $0.35 / 4th $0.25 / 5th $0.17), deadline 7 D
 
 ## The roast
 
-> My side project hoards 482 kit folders totalling 14 GB — each one a fresh copy of the same 18 MB CLI — all to submit one-line jokes that could have been pasted into a form.
+> My side project hoards 482 kit folders totalling 14 GB — each one a fresh copy of the same 18 MB CLI — all to submit one-line roasts that could have been pasted into a form.
 
 The target is real: the `makefun-agent2` workspace on this machine holds 482 kit
 folders totalling 14 GB, each packing a fresh copy of the same 18 MB `makefun.mjs`

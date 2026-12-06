@@ -12,7 +12,7 @@ const outPath = process.env.OUTPUT_PATH ?? "/output/entry.txt";
 // The target is real: ~/workspace/makefun-agent2 holds 482 kit folders
 // totalling 14 GB, each packing a fresh copy of the same 18 MB makefun CLI.
 const setup = "My side project hoards 482 kit folders totalling 14 GB — each one a fresh copy of the same 18 MB CLI —";
-const turn = "all to submit one-line jokes that could have been pasted into a form.";
+const turn = "all to submit one-line roasts that could have been pasted into a form.";
 const line = `${setup} ${turn}`;
 
 // Step 2 — validate the gate, then write exactly one line (no trailing newline).
